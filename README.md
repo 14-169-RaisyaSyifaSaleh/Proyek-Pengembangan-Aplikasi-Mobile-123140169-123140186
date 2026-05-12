@@ -13,6 +13,7 @@ Gabut
 Stress
 
 Setelah mood dipilih, aplikasi akan memberikan rekomendasi aktivitas yang sesuai.
+
 2. Random Activity Generator
 
 Aplikasi akan menampilkan aktivitas secara acak, contohnya:
