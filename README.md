@@ -64,9 +64,13 @@ Menampilkan kata-kata motivasi atau quotes singkat setiap hari untuk meningkatka
 
 
 
-Target Pengguna
+Target Pengguna : 
+
 Mahasiswa
+
 Pelajar
+
 Remaja
+
 Pengguna yang sering merasa bosan atau kurang produktif
 
