@@ -3,7 +3,15 @@
 Magerly merupakan aplikasi mobile yang membantu pengguna menemukan berbagai rekomendasi aktivitas menarik saat merasa bosan, jenuh, atau tidak produktif. Pengguna dapat memilih suasana hati atau kategori aktivitas tertentu, kemudian aplikasi akan memberikan saran kegiatan secara acak, mulai dari aktivitas hiburan, produktivitas, self-improvement, hingga kegiatan santai sehari-hari. Aplikasi ini dirancang dengan tampilan sederhana dan interaktif agar pengguna dapat memperoleh ide aktivitas dengan cepat dan menyenangkan.
 
 Terdapat Mode : 
-1. Pengguna dapat memilih suasana hati yang sedang dirasakan, seperti:
+
+1. Login & Register
+
+Login akun
+Register akun baru
+Logout
+
+
+2. Pengguna dapat memilih suasana hati yang sedang dirasakan, seperti:
 
 Bosan
 Sedih
@@ -14,7 +22,7 @@ Stress
 
 Setelah mood dipilih, aplikasi akan memberikan rekomendasi aktivitas yang sesuai.
 
-2. Random Activity Generator
+3. Random Activity Generator
 
 Aplikasi akan menampilkan aktivitas secara acak, contohnya:
 
@@ -27,7 +35,7 @@ Mencoba resep sederhana
 
 Pengguna juga dapat menekan tombol “Acak Lagi” untuk mendapatkan rekomendasi baru.
 
-3. Kategori Aktivitas
+4. Kategori Aktivitas
 
 Aktivitas dibagi menjadi beberapa kategori:
 
@@ -40,7 +48,7 @@ Santai
 
 Fitur ini memudahkan pengguna mencari aktivitas sesuai keinginan.
 
-4. Daily Challenge
+5. Daily Challenge
 
 Aplikasi memberikan tantangan harian sederhana, misalnya:
 
@@ -50,19 +58,25 @@ Membaca 5 halaman buku
 
 Jika challenge selesai, pengguna mendapat badge atau poin.
 
-5. Favorite Activity
+6. Favorite Activity
 
 Pengguna dapat menyimpan aktivitas favorit agar bisa dilihat kembali di lain waktu.
 
-6. Activity History
+7. Activity History
 
 Menyimpan riwayat aktivitas yang pernah dilakukan pengguna sehingga pengguna dapat melihat progress aktivitas hariannya.
 
-7. Quotes & Motivation
+8. Quotes & Motivation
 
 Menampilkan kata-kata motivasi atau quotes singkat setiap hari untuk meningkatkan semangat pengguna.
 
+9. Statistics Page
 
+Menampilkan:
+
+jumlah challenge selesai
+mood paling sering dipilih
+aktivitas favorit
 
 Target Pengguna : 
 
